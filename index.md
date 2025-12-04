@@ -1,6 +1,6 @@
 # Hello World
 
-This is my home page! My name is Alexander Rodriguez and I am a student at Cal State Fullerton. I am majoring in Electrical Engineering.
+This is my home page, My name is Alexander Rodriguez izaguirre and I am a student at Cal State Fullerton. I am majoring in Electrical Engineering.
 
 ## Projects for the Field of Computer Science
 
@@ -12,16 +12,16 @@ My GitHub repository address is http://github.com/alexanderizaguirre
 
 ### **Lab 11 – State Functions & Debugging**
 
-Lab 11 actually wound up being one of my favorite labs because I got to learn a lot without feeling overwhelmed. It was kind of fun to work on, and the activities seemed to make sense as I was doing them. I remember the class was pretty mellow that day, and learning the functions and how to debug made me feel like I was actually making progress.
+Lab 11 actually proved to be one of my favorite labs, as I got the opportunity to learn as much as I wanted without feeling rushed. It kind of proved to be fun, as the activities seemed to make sense as I completed them. The class was actually pretty chill that day, and it felt like I was actually learning as I discovered the functions and how to debug.
 
 ---
 
 ### **Lab 6 – Algorithms & Logic**
 
-Lab 6 was another one that I enjoyed, as it gave me insight into what an algorithm actually is and how the computer processes it. Once I got to see how it all worked, it was actually pretty cool. It wasn't too difficult, and it gave me a new perspective on how to problem-solve by thinking more like the program.
+Lab 6 was another lab that I enjoyed, as it gave insights into what an algorithm actually was and how the computer processes it. Once I actually got to understand how it worked, it was actually pretty cool. Lab 6 wasn’t that hard, and it gave me an entirely new perspective on how to look at problems.
 
 ---
 
 ### **Lab 1 – Introduction to Programming**
 
-Lab 1 was significant for me because it was easy and helped me start off on the right foot in the class. Learning basic input and output concepts eased a lot of worries for me and gave me some early confidence. Getting my first program to run made everything feel real and set the tone for the rest of the semester.
+Lab 1 was important for me because it was simple and enabled me to begin the semester off on the right foot. An introduction to basic concepts of input/output eased most of the concern for me and gave me some degree of confidence. The fact that my first program ran perfectly put the whole semester into perspective.
